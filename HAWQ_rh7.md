@@ -18,7 +18,7 @@ _**General Notes:**_
         openssl-devel openldap-devel readline-devel net-snmp-devel apr-devel libesmtp-devel cmake \ 
         libstdc++.so.6 openssh-clients openssh-server perl-JSON perl-Env libboost* glibc libcurl-devel \ 
         snappy.s390x json-c-devel.s390x boost* wget curl unzip zlib zlib-devel java-1.8.0-openjdk-devel \ 
-        pkgconfig  postgresql.s390x postgresql-devel.s390  
+        pkgconfig  postgresql.s390x postgresql-devel.s390x  
 
     sudo yum -y groupinstall "Development Tools"   
 
